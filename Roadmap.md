@@ -16,6 +16,7 @@
 - [ ] **Distance travelled** — estimate total km/miles from check-in geo sequence
 
 ### Trips
+- [ ] **Photo attachments** — attach photos to trips displayed in the trip journal
 - [ ] **Trip comparison** — side-by-side stats for two trips
 - [ ] **Trip export** — download a trip as GPX or GeoJSON
 
@@ -31,6 +32,7 @@
 - [ ] **Category mapping UI** — simple tool to map unmapped Foursquare category strings to explorer groups
 
 ### Infrastructure
+- [ ] **Mobile-friendly layout** — responsive design across all pages for small screens
 - [ ] **Incremental HTML rebuild** — only regenerate pages that changed (faster CI)
 - [ ] **Last-updated timestamp** — show build time on dashboard footer
 
